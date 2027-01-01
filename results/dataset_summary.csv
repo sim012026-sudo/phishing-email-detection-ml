@@ -1,0 +1,4 @@
+Set,Messages,Class 1,Class 0,Class 1 %
+CEAS-08 train,26148,12485,13663,47.7
+CEAS-08 test (internal),6538,3122,3416,47.8
+SpamAssassin (external),5744,1671,4073,29.1

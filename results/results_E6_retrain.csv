@@ -1,0 +1,17 @@
+exp,model,training,phish_detection_rate(Nazario test),F1_CEAS_internal,Recall_CEAS_internal,F1_Nazario_test+legit,Recall_Nazario_test+legit,F1_SpamAssassin_external,Recall_SpamAssassin_external
+E1_text,NaiveBayes,CEAS فقط,0.0262,0.9843,0.9709,0.0506,0.0262,0.384,0.2436
+E1_text,NaiveBayes,CEAS + Nazario,0.7913,0.9854,0.9741,0.8777,0.7913,0.457,0.3052
+E1_text,LogReg,CEAS فقط,0.0853,0.9941,0.992,0.1498,0.0853,0.4615,0.3459
+E1_text,LogReg,CEAS + Nazario,0.9554,0.9942,0.9936,0.9461,0.9554,0.5412,0.4339
+E1_text,RandomForest,CEAS فقط,0.0945,0.9947,0.993,0.1596,0.0945,0.256,0.1819
+E1_text,RandomForest,CEAS + Nazario,0.8963,0.9947,0.9933,0.9052,0.8963,0.3061,0.216
+E1_text,LinearSVM,CEAS فقط,0.1378,0.997,0.9962,0.2323,0.1378,0.5115,0.3848
+E1_text,LinearSVM,CEAS + Nazario,0.9751,0.9971,0.9971,0.9612,0.9751,0.5792,0.4596
+E3_hybrid,NaiveBayes,CEAS فقط,0.021,0.9846,0.9712,0.0407,0.021,0.3444,0.2136
+E3_hybrid,NaiveBayes,CEAS + Nazario,0.7743,0.9854,0.9737,0.8676,0.7743,0.4214,0.2753
+E3_hybrid,LogReg,CEAS فقط,0.1181,0.9952,0.9939,0.1969,0.1181,0.4417,0.3447
+E3_hybrid,LogReg,CEAS + Nazario,0.9541,0.9949,0.9955,0.9381,0.9541,0.5264,0.4321
+E3_hybrid,RandomForest,CEAS فقط,0.1037,0.9952,0.9926,0.1831,0.1037,0.1937,0.1143
+E3_hybrid,RandomForest,CEAS + Nazario,0.8727,0.9954,0.9942,0.9153,0.8727,0.279,0.1741
+E3_hybrid,LinearSVM,CEAS فقط,0.1601,0.9976,0.9968,0.2638,0.1601,0.5033,0.3824
+E3_hybrid,LinearSVM,CEAS + Nazario,0.9751,0.9974,0.9978,0.9562,0.9751,0.5709,0.4602
