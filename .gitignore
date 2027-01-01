@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data and private outputs (not for the repository)
+CEAS_08.csv
+SpamAssasin.csv
+Nazario.csv
+error_samples.csv
+phish_model.joblib
+*.zip
